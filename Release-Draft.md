@@ -21,7 +21,7 @@ This is a release from milestone From date - To date, Year
 *
 
 
-## Credits
+### Credits
 Thanks to the incredible contributors 🧑‍💻
 - TODO - Mention the contributors
 
